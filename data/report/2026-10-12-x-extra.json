@@ -9,12 +9,6 @@
  "projects": [
   {
    "competitor": true,
-   "cover": "covers/jiabao.jpg",
-   "id": "jiabao",
-   "name": "佳宝物业热线"
-  },
-  {
-   "competitor": true,
    "cover": "covers/x-jiaohun.jpg",
    "id": "x-jiaohun",
    "name": "叫魂 JIAOHUN"
@@ -30,6 +24,12 @@
    "cover": "covers/BV1mSa76yEor.jpg",
    "id": "BV1mSa76yEor",
    "name": "乌合之众"
+  },
+  {
+   "competitor": true,
+   "cover": "covers/jiabao.jpg",
+   "id": "jiabao",
+   "name": "佳宝物业热线"
   },
   {
    "competitor": true,

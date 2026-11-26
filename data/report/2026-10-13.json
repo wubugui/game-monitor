@@ -21,12 +21,6 @@
   },
   {
    "competitor": true,
-   "cover": "covers/steam-2333000.jpg",
-   "id": "steam-2333000",
-   "name": "银松镇"
-  },
-  {
-   "competitor": true,
    "cover": "covers/x-jiaohun.jpg",
    "id": "x-jiaohun",
    "name": "叫魂 JIAOHUN"
@@ -42,6 +36,12 @@
    "cover": "covers/BV14HHq6uEX5.jpg",
    "id": "BV14HHq6uEX5",
    "name": "泯灭"
+  },
+  {
+   "competitor": true,
+   "cover": "covers/steam-2333000.jpg",
+   "id": "steam-2333000",
+   "name": "银松镇"
   },
   {
    "competitor": true,

@@ -24,12 +24,6 @@
   },
   {
    "competitor": true,
-   "cover": "covers/x-strangetales.jpg",
-   "id": "x-strangetales",
-   "name": "民国诡事 Old China: Strange Tales（Strange Tales of Republican China）"
-  },
-  {
-   "competitor": true,
    "cover": "covers/x-jiaohun.jpg",
    "id": "x-jiaohun",
    "name": "叫魂 JIAOHUN"
@@ -42,12 +36,6 @@
   },
   {
    "competitor": true,
-   "cover": "covers/BV1GhHS6QECw.jpg",
-   "id": "BV1GhHS6QECw",
-   "name": "重启：工作日"
-  },
-  {
-   "competitor": true,
    "cover": "covers/BV15GHX6hEjk.jpg",
    "id": "BV15GHX6hEjk",
    "name": "追境"
@@ -57,6 +45,18 @@
    "cover": "covers/BV17Jap6rEjm.jpg",
    "id": "BV17Jap6rEjm",
    "name": "诡偶"
+  },
+  {
+   "competitor": true,
+   "cover": "covers/x-strangetales.jpg",
+   "id": "x-strangetales",
+   "name": "民国诡事 Old China: Strange Tales（Strange Tales of Republican China）"
+  },
+  {
+   "competitor": true,
+   "cover": "covers/BV1GhHS6QECw.jpg",
+   "id": "BV1GhHS6QECw",
+   "name": "重启：工作日"
   },
   {
    "competitor": true,

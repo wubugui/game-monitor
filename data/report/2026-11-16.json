@@ -15,12 +15,6 @@
   },
   {
    "competitor": true,
-   "cover": "covers/steam-4991870.jpg",
-   "id": "p-cea474f50d",
-   "name": "荒山诡宿"
-  },
-  {
-   "competitor": true,
    "cover": "covers/steam-4373160.jpg",
    "id": "p-6ca2ff6ae8",
    "name": "邪祟"
@@ -30,12 +24,6 @@
    "cover": "covers/steam-4762620.jpg",
    "id": "p-32fe1bc024",
    "name": "物理超度"
-  },
-  {
-   "competitor": true,
-   "cover": "covers/steam-4924120.jpg",
-   "id": "p-43b21b480d",
-   "name": "赌你敢开"
   },
   {
    "competitor": true,
@@ -99,12 +87,6 @@
   },
   {
    "competitor": true,
-   "cover": "covers/BV1zoe26JEwt.jpg",
-   "id": "BV1zoe26JEwt",
-   "name": "童年诡事录"
-  },
-  {
-   "competitor": true,
    "cover": "covers/BV14HHq6uEX5.jpg",
    "id": "BV14HHq6uEX5",
    "name": "泯灭"
@@ -114,6 +96,24 @@
    "cover": "covers/BV1mSa76yEor.jpg",
    "id": "BV1mSa76yEor",
    "name": "乌合之众"
+  },
+  {
+   "competitor": true,
+   "cover": "covers/steam-4991870.jpg",
+   "id": "p-cea474f50d",
+   "name": "荒山诡宿"
+  },
+  {
+   "competitor": true,
+   "cover": "covers/steam-4924120.jpg",
+   "id": "p-43b21b480d",
+   "name": "赌你敢开"
+  },
+  {
+   "competitor": true,
+   "cover": "covers/BV1zoe26JEwt.jpg",
+   "id": "BV1zoe26JEwt",
+   "name": "童年诡事录"
   },
   {
    "competitor": true,

@@ -9,9 +9,15 @@
  "projects": [
   {
    "competitor": true,
-   "cover": "covers/steam-4991870.jpg",
-   "id": "p-cea474f50d",
-   "name": "荒山诡宿"
+   "cover": "covers/steam-3167220.jpg",
+   "id": "p-a7ce3bb1c0",
+   "name": "祖母 grandmother"
+  },
+  {
+   "competitor": true,
+   "cover": "covers/steam-4746890.jpg",
+   "id": "p-680bfc1559",
+   "name": "世末终巡"
   },
   {
    "competitor": true,
@@ -45,21 +51,15 @@
   },
   {
    "competitor": true,
+   "cover": "covers/steam-4991870.jpg",
+   "id": "p-cea474f50d",
+   "name": "荒山诡宿"
+  },
+  {
+   "competitor": true,
    "cover": "covers/BV1NVH96SETa.jpg",
    "id": "BV1NVH96SETa",
    "name": "你就是缘由"
-  },
-  {
-   "competitor": true,
-   "cover": "covers/steam-4746890.jpg",
-   "id": "p-680bfc1559",
-   "name": "世末终巡"
-  },
-  {
-   "competitor": true,
-   "cover": "covers/steam-3167220.jpg",
-   "id": "p-a7ce3bb1c0",
-   "name": "祖母 grandmother"
   },
   {
    "competitor": true,

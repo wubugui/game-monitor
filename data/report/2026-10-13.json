@@ -15,6 +15,12 @@
   },
   {
    "competitor": true,
+   "cover": "covers/steam-5224770.jpg",
+   "id": "p-99a0661b29",
+   "name": "快乐的晴天娃娃"
+  },
+  {
+   "competitor": true,
    "cover": "covers/steam-4327330.jpg",
    "id": "p-dd4450b100",
    "name": "山瘟"
@@ -156,12 +162,6 @@
    "cover": "covers/steam-5352410.jpg",
    "id": "p-8b84f7a87f",
    "name": "念 Horizon"
-  },
-  {
-   "competitor": true,
-   "cover": "covers/steam-5224770.jpg",
-   "id": "p-99a0661b29",
-   "name": "快乐的晴天娃娃"
   },
   {
    "competitor": true,

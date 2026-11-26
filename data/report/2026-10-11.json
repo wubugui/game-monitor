@@ -27,6 +27,18 @@
   },
   {
    "competitor": true,
+   "cover": "covers/jiabao.jpg",
+   "id": "jiabao",
+   "name": "佳宝物业热线"
+  },
+  {
+   "competitor": true,
+   "cover": "covers/x-strangetales.jpg",
+   "id": "x-strangetales",
+   "name": "民国诡事 Old China: Strange Tales（Strange Tales of Republican China）"
+  },
+  {
+   "competitor": true,
    "cover": "covers/x-jiaohun.jpg",
    "id": "x-jiaohun",
    "name": "叫魂 JIAOHUN"
@@ -146,12 +158,6 @@
    "name": "纸祭"
   },
   {
-   "competitor": true,
-   "cover": "covers/jiabao.jpg",
-   "id": "jiabao",
-   "name": "佳宝物业热线"
-  },
-  {
    "competitor": false,
    "cover": "covers/x-jubaku.jpg",
    "id": "p-72baee6fce",
@@ -192,12 +198,6 @@
    "cover": "covers/x-malice.jpg",
    "id": "x-malice",
    "name": "逃脱：怨念 Escape: Malice"
-  },
-  {
-   "competitor": true,
-   "cover": "covers/x-strangetales.jpg",
-   "id": "x-strangetales",
-   "name": "民国诡事 Old China: Strange Tales（Strange Tales of Republican China）"
   },
   {
    "competitor": true,

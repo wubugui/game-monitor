@@ -33,12 +33,6 @@
   },
   {
    "competitor": true,
-   "cover": "covers/steam-4746890.jpg",
-   "id": "p-680bfc1559",
-   "name": "世末终巡"
-  },
-  {
-   "competitor": true,
    "cover": "covers/steam-4327330.jpg",
    "id": "p-dd4450b100",
    "name": "山瘟"
@@ -120,6 +114,12 @@
    "cover": "covers/BV1mSa76yEor.jpg",
    "id": "BV1mSa76yEor",
    "name": "乌合之众"
+  },
+  {
+   "competitor": true,
+   "cover": "covers/steam-4746890.jpg",
+   "id": "p-680bfc1559",
+   "name": "世末终巡"
   },
   {
    "competitor": true,

@@ -21,15 +21,15 @@
   },
   {
    "competitor": true,
-   "cover": "covers/steam-4762620.jpg",
-   "id": "p-32fe1bc024",
-   "name": "物理超度"
+   "cover": "covers/steam-4373160.jpg",
+   "id": "p-6ca2ff6ae8",
+   "name": "邪祟"
   },
   {
    "competitor": true,
-   "cover": "covers/steam-4746890.jpg",
-   "id": "p-680bfc1559",
-   "name": "世末终巡"
+   "cover": "covers/steam-4762620.jpg",
+   "id": "p-32fe1bc024",
+   "name": "物理超度"
   },
   {
    "competitor": true,
@@ -48,12 +48,6 @@
    "cover": "covers/steam-5166850.jpg",
    "id": "p-d2844d718b",
    "name": "人柱 Hitobashira"
-  },
-  {
-   "competitor": true,
-   "cover": "covers/steam-4354610.jpg",
-   "id": "steam-4354610",
-   "name": "诡影藏锋"
   },
   {
    "competitor": true,
@@ -111,6 +105,18 @@
   },
   {
    "competitor": true,
+   "cover": "covers/steam-4746890.jpg",
+   "id": "p-680bfc1559",
+   "name": "世末终巡"
+  },
+  {
+   "competitor": true,
+   "cover": "covers/steam-4354610.jpg",
+   "id": "steam-4354610",
+   "name": "诡影藏锋"
+  },
+  {
+   "competitor": true,
    "cover": "covers/steam-3167220.jpg",
    "id": "p-a7ce3bb1c0",
    "name": "祖母 grandmother"
@@ -120,12 +126,6 @@
    "cover": "covers/steam-5270150.jpg",
    "id": "p-4d51d8eab2",
    "name": "烟雨山异闻"
-  },
-  {
-   "competitor": true,
-   "cover": "covers/steam-4373160.jpg",
-   "id": "p-6ca2ff6ae8",
-   "name": "邪祟"
   },
   {
    "competitor": true,

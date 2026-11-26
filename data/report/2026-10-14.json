@@ -9,15 +9,15 @@
  "projects": [
   {
    "competitor": true,
-   "cover": "covers/steam-4762620.jpg",
-   "id": "p-32fe1bc024",
-   "name": "物理超度"
+   "cover": "covers/steam-4373160.jpg",
+   "id": "p-6ca2ff6ae8",
+   "name": "邪祟"
   },
   {
    "competitor": true,
-   "cover": "covers/steam-4746890.jpg",
-   "id": "p-680bfc1559",
-   "name": "世末终巡"
+   "cover": "covers/steam-4762620.jpg",
+   "id": "p-32fe1bc024",
+   "name": "物理超度"
   },
   {
    "competitor": true,
@@ -51,9 +51,9 @@
   },
   {
    "competitor": true,
-   "cover": "covers/steam-4373160.jpg",
-   "id": "p-6ca2ff6ae8",
-   "name": "邪祟"
+   "cover": "covers/steam-4746890.jpg",
+   "id": "p-680bfc1559",
+   "name": "世末终巡"
   },
   {
    "competitor": true,

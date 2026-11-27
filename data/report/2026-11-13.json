@@ -93,6 +93,12 @@
   },
   {
    "competitor": true,
+   "cover": "covers/BV1NVH96SETa.jpg",
+   "id": "BV1NVH96SETa",
+   "name": "你就是缘由"
+  },
+  {
+   "competitor": true,
    "cover": "covers/BV1mSa76yEor.jpg",
    "id": "BV1mSa76yEor",
    "name": "乌合之众"
@@ -126,12 +132,6 @@
    "cover": "covers/steam-4924120.jpg",
    "id": "p-43b21b480d",
    "name": "赌你敢开"
-  },
-  {
-   "competitor": true,
-   "cover": "covers/BV1NVH96SETa.jpg",
-   "id": "BV1NVH96SETa",
-   "name": "你就是缘由"
   },
   {
    "competitor": true,

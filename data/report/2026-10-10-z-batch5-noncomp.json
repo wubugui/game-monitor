@@ -9,6 +9,12 @@
  "projects": [
   {
    "competitor": false,
+   "cover": "covers/BV1Tsps6kEju.jpg",
+   "id": "BV1Tsps6kEju",
+   "name": "影之刃零"
+  },
+  {
+   "competitor": false,
    "cover": "covers/BV1KCbP6hEsh.jpg",
    "id": "BV1KCbP6hEsh",
    "name": "麒麟刀"
@@ -36,12 +42,6 @@
    "cover": "covers/BV1QMh466E16.jpg",
    "id": "BV1QMh466E16",
    "name": "查无此地"
-  },
-  {
-   "competitor": false,
-   "cover": "covers/BV1Tsps6kEju.jpg",
-   "id": "BV1Tsps6kEju",
-   "name": "影之刃零"
   },
   {
    "competitor": false,

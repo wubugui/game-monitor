@@ -18,6 +18,12 @@
  "projects": [
   {
    "competitor": false,
+   "cover": "covers/BV1Tsps6kEju.jpg",
+   "id": "BV1Tsps6kEju",
+   "name": "影之刃零"
+  },
+  {
+   "competitor": false,
    "cover": "covers/steam-5270150.jpg",
    "id": "p-4d51d8eab2",
    "name": "烟雨山异闻"
@@ -321,12 +327,6 @@
    "cover": "covers/BV1W1Y763Efb.jpg",
    "id": "BV1W1Y763Efb",
    "name": "心象天仪本线"
-  },
-  {
-   "competitor": false,
-   "cover": "covers/BV1Tsps6kEju.jpg",
-   "id": "BV1Tsps6kEju",
-   "name": "影之刃零"
   },
   {
    "competitor": false,

@@ -33,6 +33,12 @@
   },
   {
    "competitor": true,
+   "cover": "covers/steam-4354610.jpg",
+   "id": "steam-4354610",
+   "name": "诡影藏锋"
+  },
+  {
+   "competitor": true,
    "cover": "covers/steam-3820460.jpg",
    "id": "steam-3820460",
    "name": "末班"
@@ -69,6 +75,12 @@
   },
   {
    "competitor": true,
+   "cover": "covers/BV1S7LR6VEKc.jpg",
+   "id": "BV1gE411y7q8",
+   "name": "请神"
+  },
+  {
+   "competitor": true,
    "cover": "covers/BV17Jap6rEjm.jpg",
    "id": "BV17Jap6rEjm",
    "name": "诡偶"
@@ -99,12 +111,6 @@
   },
   {
    "competitor": true,
-   "cover": "covers/steam-4354610.jpg",
-   "id": "steam-4354610",
-   "name": "诡影藏锋"
-  },
-  {
-   "competitor": true,
    "cover": "covers/steam-2333000.jpg",
    "id": "steam-2333000",
    "name": "银松镇"
@@ -120,12 +126,6 @@
    "cover": "covers/steam-4924120.jpg",
    "id": "p-43b21b480d",
    "name": "赌你敢开"
-  },
-  {
-   "competitor": true,
-   "cover": "covers/BV1S7LR6VEKc.jpg",
-   "id": "BV1gE411y7q8",
-   "name": "请神"
   },
   {
    "competitor": false,

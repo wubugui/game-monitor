@@ -24,6 +24,12 @@
   },
   {
    "competitor": true,
+   "cover": "covers/x-rubbings.jpg",
+   "id": "p-b4beba7e64",
+   "name": "诡拓 Rubbings"
+  },
+  {
+   "competitor": true,
    "cover": "covers/x-jiaohun.jpg",
    "id": "x-jiaohun",
    "name": "叫魂 JIAOHUN"
@@ -63,12 +69,6 @@
    "cover": "covers/BV1GhHS6QECw.jpg",
    "id": "BV1GhHS6QECw",
    "name": "重启：工作日"
-  },
-  {
-   "competitor": true,
-   "cover": "covers/x-rubbings.jpg",
-   "id": "p-b4beba7e64",
-   "name": "诡拓 Rubbings"
   },
   {
    "competitor": true,

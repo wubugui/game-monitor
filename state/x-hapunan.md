@@ -28,7 +28,7 @@ discovery_date: "2026-10-10"
 ---
 # ⭐ Hapunan
 <!-- psum:start -->
-<!-- added:2026-11-28 -->
+<!-- added:2026-11-30 -->
 
 ## 项目总结
 
@@ -235,9 +235,13 @@ discovery_date: "2026-10-10"
 <!-- recrawl:2026-11-28 -->
 **B站评论/弹幕全量重抓（对应 2026-11-28 日报；评论/弹幕于 2026-11-28 02:37 开抓、11-29 凌间续完登录态采集）**：高播放 top5 视频 BV1HEXMBZEmn（21.4万播放）；BV1ncKPenEdZ（7.4万播放）；BV1q6AoeXEyh（7.0万播放）；BV1BHta6xEMm（1.4万播放）；BV1uytV6ZEpF（1.3万播放）。评论含楼中楼、弹幕按分段全量拉取，标题与本游戏无关的视频不计入分析。热度基线为已发布的 11-26（11-26 热度采于 2026-11-27 06:01～06:18 Asia/Singapore 补采快照）；本报为 11-28 早间日报，对照窗从该快照至本次采集，约 20 小时，不是标准 24 小时早间窗，也不是 11-23～11-26 刊的凌间短窗，不得写成今日仍在涨或爬升更快/更慢，也不得把 11-22 约 5.6 日窗或 11-23～11-26 刊短窗的幅度当成 11-28 的新热。按评论时间戳能区分的已分开，不以开跑后新出现的评论冒充更早时刻的讨论。
 
+<!-- added:2026-11-30 -->
+<!-- recrawl:2026-11-30 -->
+**B站评论/弹幕全量重抓（对应 2026-11-30 日报；评论/弹幕于 2026-11-30 02:32 开抓、日间续完登录态采集）**：高播放 top5 视频 BV1HEXMBZEmn（21.5万播放）；BV1ncKPenEdZ（7.4万播放）；BV1q6AoeXEyh（7.0万播放）；BV1BHta6xEMm（1.4万播放）；BV1uytV6ZEpF（1.3万播放）。评论含楼中楼、弹幕按分段全量拉取，标题与本游戏无关的视频不计入分析。热度基线为已发布的 11-28（热度快照终点 2026-11-28 02:36:40 Asia/Singapore）；本报为 11-30 早间日报，对照窗从该快照终点至本次采集，约 47.5～48 小时，不是标准 24 小时早间窗，也不是 11-28 刊的约 20 小时窗，不得写成今日仍在涨或爬升更快/更慢，也不得把 11-28 约 20 小时窗或更早短窗的幅度当成 11-30 的新热。按评论时间戳能区分的已分开，不以开跑后新出现的评论冒充更早时刻的讨论。
+
 ## 实际评价
 <!-- feedback:start -->
-<!-- added:2026-11-28 -->
+<!-- added:2026-11-30 -->
 
 ### 玩家反馈分析
 
@@ -343,7 +347,7 @@ discovery_date: "2026-10-10"
 - 「故事很棒！结尾有点突兀，我不得不这么说，但其余部分非常精彩！这是我玩过的最好的菲律宾独立游戏之一。强烈推荐 https://youtu.be/sZ3ID7l4dS0（原文：Great story! Ending was a bit abrupt I have to say, but the rest of the games was awesome! One of the best Filipino Indie Games I have played. Definitely recommend https://youtu.be/sZ3ID7l4dS0）」（1赞） 〔Steam评测〕
 - 「我会把它形容为非常可爱的“屎”但带菲律宾味！这不是贬义，而是说我本来期待更糟的，结果却是一颗珍珠。可惜 Jaeyna！（原文：Lo definirei una cacata molto carina ma filippina! Che non è dispregiativo ma è per dire che mi aspettavo peggio ed invece grande perla. Peccato per Jaeyna!）」（1赞） 〔Steam评测〕
 
-> 分类方法（粗略）：情感与话题为规则词典自动分类（`scripts/feedback_analysis.py`），反讽、梗和外文可能误判。抽样 60 条与大模型判断对照，一致率约 65%，主要偏差是把带态度的评论判成「中性」，所以好评和差评的实际比例都比表里高，看相对高低和趋势即可。数据截至 2026-11-28。
+> 分类方法（粗略）：情感与话题为规则词典自动分类（`scripts/feedback_analysis.py`），反讽、梗和外文可能误判。抽样 60 条与大模型判断对照，一致率约 65%，主要偏差是把带态度的评论判成「中性」，所以好评和差评的实际比例都比表里高，看相对高低和趋势即可。数据截至 2026-11-30。
 
 <!-- feedback:end -->
 <!-- added:meta -->

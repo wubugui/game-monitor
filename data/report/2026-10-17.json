@@ -9,6 +9,12 @@
  "projects": [
   {
    "competitor": true,
+   "cover": "covers/steam-3432650.jpg",
+   "id": "p-b1bd7fdc25",
+   "name": "追曙"
+  },
+  {
+   "competitor": true,
    "cover": "covers/steam-4746890.jpg",
    "id": "p-680bfc1559",
    "name": "世末终巡"
@@ -54,12 +60,6 @@
    "cover": "covers/steam-2333000.jpg",
    "id": "steam-2333000",
    "name": "银松镇"
-  },
-  {
-   "competitor": true,
-   "cover": "covers/steam-3432650.jpg",
-   "id": "p-b1bd7fdc25",
-   "name": "追曙"
   },
   {
    "competitor": true,

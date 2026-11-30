@@ -92,16 +92,16 @@
    "name": "泯灭"
   },
   {
-   "competitor": false,
-   "cover": "covers/BV1Tsps6kEju.jpg",
-   "id": "BV1Tsps6kEju",
-   "name": "影之刃零"
-  },
-  {
    "competitor": true,
    "cover": "covers/BV1mSa76yEor.jpg",
    "id": "BV1mSa76yEor",
    "name": "乌合之众"
+  },
+  {
+   "competitor": false,
+   "cover": "covers/BV1Tsps6kEju.jpg",
+   "id": "BV1Tsps6kEju",
+   "name": "影之刃零"
   }
  ],
  "sections": [
